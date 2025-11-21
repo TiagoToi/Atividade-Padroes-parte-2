@@ -1,0 +1,11 @@
+[TREE-DESK Patterns Demo] Demo iniciado
+[TREE-DESK Patterns Demo] Email sent: [task_created] {'title': 'Corrigir bug login', 'priority': 10}
+[TREE-DESK Patterns Demo] SMS sent: [task_created] {'title': 'Corrigir bug login', 'priority': 10}
+[TREE-DESK Patterns Demo] Email sent: [task_created] {'title': 'Refatorar módulo X', 'priority': 3}
+[TREE-DESK Patterns Demo] SMS sent: [task_created] {'title': 'Refatorar módulo X', 'priority': 3}
+[TREE-DESK Patterns Demo] Email sent: [task_created] {'title': 'Escrever documentação', 'priority': 5}
+[TREE-DESK Patterns Demo] SMS sent: [task_created] {'title': 'Escrever documentação', 'priority': 5}
+[TREE-DESK Patterns Demo] Tarefas ordenadas por prioridade:
+[TREE-DESK Patterns Demo] Task(title='Corrigir bug login', importance=5, deadline_days=1, priority=10)
+[TREE-DESK Patterns Demo] Task(title='Escrever documentação', importance=2, deadline_days=2, priority=5)
+[TREE-DESK Patterns Demo] Task(title='Refatorar módulo X', importance=3, deadline_days=10, priority=3)
